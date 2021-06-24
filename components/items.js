@@ -50,8 +50,8 @@ function MoreFooter ({ cursor, fetchMore, offset }) {
   if (cursor) {
     Footer = () => (
       <Button
-        variant='secondary'
-        size='sm'
+        variant='primary'
+        size='md'
         onClick={async () => {
           setLoading(true)
           await fetchMore({
@@ -61,7 +61,7 @@ function MoreFooter ({ cursor, fetchMore, offset }) {
           })
           setLoading(false)
         }}
-      >Load more
+      >more
       </Button>
     )
   } else {
